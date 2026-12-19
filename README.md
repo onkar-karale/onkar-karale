@@ -290,7 +290,7 @@ mindmap
 <br>
 
 <div align="center">
-  <img src="./connect.gif" width="220" alt="Tech Animation" />
+  <img src="./Connect.gif" width="220" alt="Tech Animation" />
 </div>
 
 <br>
