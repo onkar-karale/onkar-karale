@@ -253,31 +253,29 @@ mindmap
 ## <img src="https://user-images.githubusercontent.com/74038190/216112957-034e1f8b-5468-4857-8512-9cd2bac35bb6.png" width="30" /> GitHub Metrics
 
 <div align="center">
-
   <!-- GitHub Profile + Stats -->
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ItsOnkar-dev&theme=transparent"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=onkar-karale&theme=transparent"
     width="49%"
     height="200"
     alt="GitHub Stats"
   />
-    <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ItsOnkar-dev&theme=transparent"
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=onkar-karale&theme=transparent"
     width="49%"
     height="200"
     alt="Top Languages"
   />
-
 </div>
 
 <br>
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=ItsOnkar-dev&theme=dracula&hide_border=true&background=0d1117&ring=F75C7E&fire=F75C7E&currStreakNum=F75C7E&sideNums=c9d1d9&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=c9d1d9"
-width="49%"
-height="200"
-alt="GitHub Streak"
+    src="https://streak-stats.demolab.com/?user=onkar-karale&theme=dracula&hide_border=true&background=0d1117&ring=F75C7E&fire=F75C7E&currStreakNum=F75C7E&sideNums=c9d1d9&currStreakLabel=F75C7E&sideLabels=c9d1d9&dates=c9d1d9"
+    width="49%"
+    height="200"
+    alt="GitHub Streak"
   />
 </div>
 
@@ -285,7 +283,7 @@ alt="GitHub Streak"
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ItsOnkar-dev&custom_title=Contribution%20Graph&bg_color=0d1117&color=F75C7E&line=F75C7E&point=ff9494&area=true&hide_border=true&radius=16"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=onkar-karale&custom_title=Contribution%20Graph&bg_color=0d1117&color=F75C7E&line=F75C7E&point=ff9494&area=true&hide_border=true&radius=16"
     width="100%"
     alt="Contribution Graph"
   />
